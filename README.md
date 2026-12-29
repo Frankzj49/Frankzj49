@@ -12,6 +12,8 @@ aplicaciones web y automatizar tareas.
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![COBOL](https://img.shields.io/badge/COBOL-005CA5)
 
 También trabajo con SQL y Cloud Firestore.
 
@@ -24,3 +26,6 @@ actualización automática de stock y roles de usuario.
 C# para desarrollo de videojuegos.
 
 📍 Chile · Inglés intermedio
+
+## 📫 Contacto
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Francisco_Villegas-0A66C2)](https://www.linkedin.com/in/francisco-villegas-4bb28333b)
